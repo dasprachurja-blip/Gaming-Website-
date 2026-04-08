@@ -1,0 +1,14 @@
+[31mBuild failed with 1 error:
+
+[plugin @tailwindcss/vite:generate:build] C:/Users/Prachurja/OneDrive/Desktop/New folder/awardP/src/index.css
+Error: `@utility` cannot be nested.
+    at file:///C:/Users/Prachurja/OneDrive/Desktop/New%20folder/awardP/node_modules/tailwindcss/dist/chunk-F4544Y4M.mjs:32:3317
+    at Cr (file:///C:/Users/Prachurja/OneDrive/Desktop/New%20folder/awardP/node_modules/tailwindcss/dist/chunk-F4544Y4M.mjs:3:1733)
+    at _ (file:///C:/Users/Prachurja/OneDrive/Desktop/New%20folder/awardP/node_modules/tailwindcss/dist/chunk-F4544Y4M.mjs:3:1377)
+    at Zi (file:///C:/Users/Prachurja/OneDrive/Desktop/New%20folder/awardP/node_modules/tailwindcss/dist/chunk-F4544Y4M.mjs:32:2712)
+    at async ua (file:///C:/Users/Prachurja/OneDrive/Desktop/New%20folder/awardP/node_modules/tailwindcss/dist/chunk-F4544Y4M.mjs:38:631)
+    at async yf (file:///C:/Users/Prachurja/OneDrive/Desktop/New%20folder/awardP/node_modules/tailwindcss/dist/chunk-F4544Y4M.mjs:38:1406)
+    at async uu (file:///C:/Users/Prachurja/OneDrive/Desktop/New%20folder/awardP/node_modules/@tailwindcss/node/dist/index.mjs:10:3457)
+    at async B.generate (file:///C:/Users/Prachurja/OneDrive/Desktop/New%20folder/awardP/node_modules/@tailwindcss/vite/dist/index.mjs:1:5236)
+    at async TransformPluginContextImpl.handler (file:///C:/Users/Prachurja/OneDrive/Desktop/New%20folder/awardP/node_modules/@tailwindcss/vite/dist/index.mjs:1:3957)
+    at async plugin (file:///C:/Users/Prachurja/OneDrive/Desktop/New%20folder/awardP/node_modules/rolldown/dist/shared/bindingify-input-options-e7ze4hPR.mjs:1129:16)[39m
